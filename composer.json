@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/cif",
+    "description": "CoreUI Flags from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "cif"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "CC0-1.0",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/cif"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
